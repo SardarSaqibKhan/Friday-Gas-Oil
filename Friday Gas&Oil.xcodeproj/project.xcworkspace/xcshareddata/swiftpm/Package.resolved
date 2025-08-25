@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "starxpand-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/star-micronics/StarXpand-SDK-iOS",
+      "state" : {
+        "revision" : "7f9669747189d1aaa019aba09599ab4b8efab470",
+        "version" : "2.2.0"
+      }
+    }
+  ],
+  "version" : 2
+}

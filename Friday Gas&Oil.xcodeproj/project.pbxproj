@@ -1,0 +1,524 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6454C5B2298FC565001CF76D /* Delegates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6454C5B1298FC565001CF76D /* Delegates.swift */; };
+		6454C5B5298FC9D9001CF76D /* UserDefualts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6454C5B4298FC9D9001CF76D /* UserDefualts.swift */; };
+		6454C5B9298FCBB2001CF76D /* MessagePopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6454C5B7298FCBB2001CF76D /* MessagePopupViewController.swift */; };
+		6454C5BA298FCBB2001CF76D /* MessagePopupViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 6454C5B8298FCBB2001CF76D /* MessagePopupViewController.xib */; };
+		6454C5BD298FD406001CF76D /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6454C5BC298FD406001CF76D /* Constants.swift */; };
+		6454C5BF298FD5EE001CF76D /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6454C5BE298FD5EE001CF76D /* String.swift */; };
+		6454C5C2298FDD92001CF76D /* Enum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6454C5C1298FDD92001CF76D /* Enum.swift */; };
+		6454C5C5299015E9001CF76D /* StarIO10 in Frameworks */ = {isa = PBXBuildFile; productRef = 6454C5C4299015E9001CF76D /* StarIO10 */; };
+		64ADE4AB298EA5C400852D06 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4AA298EA5C400852D06 /* AppDelegate.swift */; };
+		64ADE4AD298EA5C400852D06 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4AC298EA5C400852D06 /* SceneDelegate.swift */; };
+		64ADE4B2298EA5C400852D06 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 64ADE4B0298EA5C400852D06 /* Main.storyboard */; };
+		64ADE4B7298EA5C600852D06 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 64ADE4B6298EA5C600852D06 /* Assets.xcassets */; };
+		64ADE4BA298EA5C600852D06 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 64ADE4B8298EA5C600852D06 /* LaunchScreen.storyboard */; };
+		64ADE4C2298EC64300852D06 /* ReciptViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4C1298EC64300852D06 /* ReciptViewController.swift */; };
+		64ADE4C5298ED05300852D06 /* UIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4C4298ED05300852D06 /* UIView.swift */; };
+		64ADE4C7298F91BB00852D06 /* EditProductInfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4C6298F91BB00852D06 /* EditProductInfoViewController.swift */; };
+		64ADE4CB298F924F00852D06 /* UIViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4CA298F924F00852D06 /* UIViewController.swift */; };
+		64ADE4CD298F95F500852D06 /* EditCompanyInfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4CC298F95F500852D06 /* EditCompanyInfoViewController.swift */; };
+		64ADE4CF298F989600852D06 /* SalePriceCalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4CE298F989600852D06 /* SalePriceCalViewController.swift */; };
+		64ADE4D1298F993200852D06 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64ADE4D0298F993200852D06 /* HomeViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6454C5B1298FC565001CF76D /* Delegates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Delegates.swift; sourceTree = "<group>"; };
+		6454C5B4298FC9D9001CF76D /* UserDefualts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefualts.swift; sourceTree = "<group>"; };
+		6454C5B7298FCBB2001CF76D /* MessagePopupViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MessagePopupViewController.swift; sourceTree = "<group>"; };
+		6454C5B8298FCBB2001CF76D /* MessagePopupViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = MessagePopupViewController.xib; sourceTree = "<group>"; };
+		6454C5BC298FD406001CF76D /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		6454C5BE298FD5EE001CF76D /* String.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String.swift; sourceTree = "<group>"; };
+		6454C5C1298FDD92001CF76D /* Enum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enum.swift; sourceTree = "<group>"; };
+		64ADE4A7298EA5C400852D06 /* Friday Gas&Oil.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Friday Gas&Oil.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		64ADE4AA298EA5C400852D06 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		64ADE4AC298EA5C400852D06 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		64ADE4B1298EA5C400852D06 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		64ADE4B6298EA5C600852D06 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		64ADE4B9298EA5C600852D06 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		64ADE4BB298EA5C600852D06 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		64ADE4C1298EC64300852D06 /* ReciptViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReciptViewController.swift; sourceTree = "<group>"; };
+		64ADE4C4298ED05300852D06 /* UIView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UIView.swift; sourceTree = "<group>"; };
+		64ADE4C6298F91BB00852D06 /* EditProductInfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProductInfoViewController.swift; sourceTree = "<group>"; };
+		64ADE4CA298F924F00852D06 /* UIViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UIViewController.swift; sourceTree = "<group>"; };
+		64ADE4CC298F95F500852D06 /* EditCompanyInfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditCompanyInfoViewController.swift; sourceTree = "<group>"; };
+		64ADE4CE298F989600852D06 /* SalePriceCalViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SalePriceCalViewController.swift; sourceTree = "<group>"; };
+		64ADE4D0298F993200852D06 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		64ADE4A4298EA5C400852D06 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6454C5C5299015E9001CF76D /* StarIO10 in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6454C5B0298FC54F001CF76D /* Delegates */ = {
+			isa = PBXGroup;
+			children = (
+				6454C5B1298FC565001CF76D /* Delegates.swift */,
+			);
+			path = Delegates;
+			sourceTree = "<group>";
+		};
+		6454C5B3298FC7B9001CF76D /* User Defualts */ = {
+			isa = PBXGroup;
+			children = (
+				6454C5B4298FC9D9001CF76D /* UserDefualts.swift */,
+			);
+			path = "User Defualts";
+			sourceTree = "<group>";
+		};
+		6454C5B6298FCB9E001CF76D /* Popups */ = {
+			isa = PBXGroup;
+			children = (
+				6454C5B7298FCBB2001CF76D /* MessagePopupViewController.swift */,
+				6454C5B8298FCBB2001CF76D /* MessagePopupViewController.xib */,
+			);
+			path = Popups;
+			sourceTree = "<group>";
+		};
+		6454C5BB298FD3FA001CF76D /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				6454C5BC298FD406001CF76D /* Constants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		6454C5C0298FDD84001CF76D /* Enum */ = {
+			isa = PBXGroup;
+			children = (
+				6454C5C1298FDD92001CF76D /* Enum.swift */,
+			);
+			path = Enum;
+			sourceTree = "<group>";
+		};
+		64ADE49E298EA5C400852D06 = {
+			isa = PBXGroup;
+			children = (
+				64ADE4A9298EA5C400852D06 /* Friday Gas&Oil */,
+				64ADE4A8298EA5C400852D06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		64ADE4A8298EA5C400852D06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				64ADE4A7298EA5C400852D06 /* Friday Gas&Oil.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		64ADE4A9298EA5C400852D06 /* Friday Gas&Oil */ = {
+			isa = PBXGroup;
+			children = (
+				6454C5C0298FDD84001CF76D /* Enum */,
+				6454C5BB298FD3FA001CF76D /* Constants */,
+				6454C5B6298FCB9E001CF76D /* Popups */,
+				6454C5B3298FC7B9001CF76D /* User Defualts */,
+				6454C5B0298FC54F001CF76D /* Delegates */,
+				64ADE4C9298F91DF00852D06 /* Supporting Files */,
+				64ADE4C8298F91C800852D06 /* ViewControllers */,
+				64ADE4C3298ED04100852D06 /* Extensions */,
+				64ADE4B0298EA5C400852D06 /* Main.storyboard */,
+				64ADE4B6298EA5C600852D06 /* Assets.xcassets */,
+				64ADE4B8298EA5C600852D06 /* LaunchScreen.storyboard */,
+				64ADE4BB298EA5C600852D06 /* Info.plist */,
+			);
+			path = "Friday Gas&Oil";
+			sourceTree = "<group>";
+		};
+		64ADE4C3298ED04100852D06 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				64ADE4CA298F924F00852D06 /* UIViewController.swift */,
+				64ADE4C4298ED05300852D06 /* UIView.swift */,
+				6454C5BE298FD5EE001CF76D /* String.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		64ADE4C8298F91C800852D06 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				64ADE4C1298EC64300852D06 /* ReciptViewController.swift */,
+				64ADE4C6298F91BB00852D06 /* EditProductInfoViewController.swift */,
+				64ADE4CC298F95F500852D06 /* EditCompanyInfoViewController.swift */,
+				64ADE4CE298F989600852D06 /* SalePriceCalViewController.swift */,
+				64ADE4D0298F993200852D06 /* HomeViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		64ADE4C9298F91DF00852D06 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				64ADE4AC298EA5C400852D06 /* SceneDelegate.swift */,
+				64ADE4AA298EA5C400852D06 /* AppDelegate.swift */,
+			);
+			path = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		64ADE4A6298EA5C400852D06 /* Friday Gas&Oil */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64ADE4BE298EA5C600852D06 /* Build configuration list for PBXNativeTarget "Friday Gas&Oil" */;
+			buildPhases = (
+				64ADE4A3298EA5C400852D06 /* Sources */,
+				64ADE4A4298EA5C400852D06 /* Frameworks */,
+				64ADE4A5298EA5C400852D06 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Friday Gas&Oil";
+			packageProductDependencies = (
+				6454C5C4299015E9001CF76D /* StarIO10 */,
+			);
+			productName = "Friday Gas&Oil";
+			productReference = 64ADE4A7298EA5C400852D06 /* Friday Gas&Oil.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		64ADE49F298EA5C400852D06 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					64ADE4A6298EA5C400852D06 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = 64ADE4A2298EA5C400852D06 /* Build configuration list for PBXProject "Friday Gas&Oil" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 64ADE49E298EA5C400852D06;
+			packageReferences = (
+				6454C5C3299015E9001CF76D /* XCRemoteSwiftPackageReference "StarXpand-SDK-iOS" */,
+			);
+			productRefGroup = 64ADE4A8298EA5C400852D06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				64ADE4A6298EA5C400852D06 /* Friday Gas&Oil */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		64ADE4A5298EA5C400852D06 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64ADE4BA298EA5C600852D06 /* LaunchScreen.storyboard in Resources */,
+				64ADE4B7298EA5C600852D06 /* Assets.xcassets in Resources */,
+				64ADE4B2298EA5C400852D06 /* Main.storyboard in Resources */,
+				6454C5BA298FCBB2001CF76D /* MessagePopupViewController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		64ADE4A3298EA5C400852D06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64ADE4CB298F924F00852D06 /* UIViewController.swift in Sources */,
+				64ADE4C5298ED05300852D06 /* UIView.swift in Sources */,
+				64ADE4AB298EA5C400852D06 /* AppDelegate.swift in Sources */,
+				64ADE4C7298F91BB00852D06 /* EditProductInfoViewController.swift in Sources */,
+				6454C5B5298FC9D9001CF76D /* UserDefualts.swift in Sources */,
+				6454C5B9298FCBB2001CF76D /* MessagePopupViewController.swift in Sources */,
+				64ADE4AD298EA5C400852D06 /* SceneDelegate.swift in Sources */,
+				64ADE4D1298F993200852D06 /* HomeViewController.swift in Sources */,
+				6454C5B2298FC565001CF76D /* Delegates.swift in Sources */,
+				6454C5C2298FDD92001CF76D /* Enum.swift in Sources */,
+				64ADE4CD298F95F500852D06 /* EditCompanyInfoViewController.swift in Sources */,
+				6454C5BD298FD406001CF76D /* Constants.swift in Sources */,
+				6454C5BF298FD5EE001CF76D /* String.swift in Sources */,
+				64ADE4CF298F989600852D06 /* SalePriceCalViewController.swift in Sources */,
+				64ADE4C2298EC64300852D06 /* ReciptViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		64ADE4B0298EA5C400852D06 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				64ADE4B1298EA5C400852D06 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		64ADE4B8298EA5C600852D06 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				64ADE4B9298EA5C600852D06 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		64ADE4BC298EA5C600852D06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		64ADE4BD298EA5C600852D06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		64ADE4BF298EA5C600852D06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3JY9ZTYGF6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Friday Gas&Oil/Info.plist";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Use Bluetooth for communication with the printer";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Use Bluetooth for communication with the printer";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Use Local Network for communication with the printer or discovery the printers.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jordanfriday.apps.Friday-Gas-Oil";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		64ADE4C0298EA5C600852D06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3JY9ZTYGF6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Friday Gas&Oil/Info.plist";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Use Bluetooth for communication with the printer";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Use Bluetooth for communication with the printer";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Use Local Network for communication with the printer or discovery the printers.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jordanfriday.apps.Friday-Gas-Oil";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		64ADE4A2298EA5C400852D06 /* Build configuration list for PBXProject "Friday Gas&Oil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64ADE4BC298EA5C600852D06 /* Debug */,
+				64ADE4BD298EA5C600852D06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		64ADE4BE298EA5C600852D06 /* Build configuration list for PBXNativeTarget "Friday Gas&Oil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64ADE4BF298EA5C600852D06 /* Debug */,
+				64ADE4C0298EA5C600852D06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6454C5C3299015E9001CF76D /* XCRemoteSwiftPackageReference "StarXpand-SDK-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/star-micronics/StarXpand-SDK-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6454C5C4299015E9001CF76D /* StarIO10 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6454C5C3299015E9001CF76D /* XCRemoteSwiftPackageReference "StarXpand-SDK-iOS" */;
+			productName = StarIO10;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 64ADE49F298EA5C400852D06 /* Project object */;
+}

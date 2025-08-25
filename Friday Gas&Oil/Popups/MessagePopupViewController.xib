@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="ipad12_9" orientation="portrait" layout="fullscreen" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="GreycliffCF-Bold.ttf">
+            <string>GreycliffCF-Bold</string>
+        </array>
+        <array key="GreycliffCF-Regular.ttf">
+            <string>GreycliffCF-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MessagePopupViewController" customModule="Friday_Gas_Oil" customModuleProvider="target">
+            <connections>
+                <outlet property="backView" destination="eg2-ye-qWE" id="Owf-Jn-DB0"/>
+                <outlet property="loginButton" destination="Xce-WA-UVO" id="z99-E2-Zw3"/>
+                <outlet property="popupMessageLabel" destination="hGN-xU-Oc4" id="mlw-cn-vYP"/>
+                <outlet property="popuptitleLabel" destination="rKj-0D-Lxd" id="asd-2i-AWO"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="1024" height="1366"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="eg2-ye-qWE" userLabel="BackView">
+                    <rect key="frame" x="0.0" y="0.0" width="1024" height="1366"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </view>
+                <stackView opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="2dw-V8-bek">
+                    <rect key="frame" x="0.0" y="1119" width="1024" height="247"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HYd-EJ-3Yg">
+                            <rect key="frame" x="0.0" y="0.0" width="1024" height="16"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eqU-GH-Bk5">
+                                    <rect key="frame" x="496" y="11" width="32" height="5"/>
+                                    <color key="backgroundColor" name="titleViewBoarder"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="32" id="Udk-aX-mWP"/>
+                                        <constraint firstAttribute="height" constant="5" id="p91-71-j40"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                    <color key="textColor" name="titleViewBoarder"/>
+                                    <color key="highlightedColor" name="titleViewBoarder"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="roundRadius">
+                                            <real key="value" value="2.5"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="eqU-GH-Bk5" secondAttribute="bottom" id="Pld-ir-fid"/>
+                                <constraint firstAttribute="height" constant="16" id="ifr-cP-azB"/>
+                                <constraint firstItem="eqU-GH-Bk5" firstAttribute="centerX" secondItem="HYd-EJ-3Yg" secondAttribute="centerX" id="jt1-Fl-4A0"/>
+                            </constraints>
+                        </view>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0ns-KJ-rZk">
+                            <rect key="frame" x="0.0" y="16" width="1024" height="54"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Alert" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rKj-0D-Lxd">
+                                    <rect key="frame" x="23" y="31.5" width="976" height="22.5"/>
+                                    <fontDescription key="fontDescription" name="GreycliffCF-Bold" family="Greycliff CF" pointSize="19"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="rKj-0D-Lxd" firstAttribute="leading" secondItem="0ns-KJ-rZk" secondAttribute="leading" constant="23" id="584-J6-CbT"/>
+                                <constraint firstAttribute="height" constant="54" id="VUK-H1-l4m"/>
+                                <constraint firstAttribute="bottom" secondItem="rKj-0D-Lxd" secondAttribute="bottom" id="e7y-Ad-Ffx"/>
+                                <constraint firstAttribute="trailing" secondItem="rKj-0D-Lxd" secondAttribute="trailing" constant="25" id="kxW-M5-niK"/>
+                            </constraints>
+                        </view>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dbd-nV-SN2">
+                            <rect key="frame" x="0.0" y="70" width="1024" height="79"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="--" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hGN-xU-Oc4">
+                                    <rect key="frame" x="23" y="10" width="976" height="59"/>
+                                    <fontDescription key="fontDescription" name="GreycliffCF-Regular" family="Greycliff CF" pointSize="16"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="hGN-xU-Oc4" firstAttribute="top" secondItem="dbd-nV-SN2" secondAttribute="top" constant="10" id="BhR-CR-pXz"/>
+                                <constraint firstAttribute="trailing" secondItem="hGN-xU-Oc4" secondAttribute="trailing" constant="25" id="PqG-zY-0AB"/>
+                                <constraint firstItem="hGN-xU-Oc4" firstAttribute="leading" secondItem="dbd-nV-SN2" secondAttribute="leading" constant="23" id="VHW-8S-Rpa"/>
+                                <constraint firstAttribute="bottom" secondItem="hGN-xU-Oc4" secondAttribute="bottom" constant="10" id="hcC-XD-tlm"/>
+                            </constraints>
+                        </view>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BJB-Rq-HCD">
+                            <rect key="frame" x="0.0" y="149" width="1024" height="98"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Xce-WA-UVO">
+                                    <rect key="frame" x="23" y="0.0" width="978" height="53"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="53" id="Mu5-NS-0xp"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="21"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" title="Ok">
+                                        <color key="titleColor" systemColor="labelColor"/>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="borderWid">
+                                            <real key="value" value="2"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="borderClr">
+                                            <color key="value" name="LogoRedColor"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="roundRadius">
+                                            <real key="value" value="12"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="loginButtonTapped:" destination="-1" eventType="touchUpInside" id="bSH-zW-Nc3"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="Xce-WA-UVO" firstAttribute="leading" secondItem="BJB-Rq-HCD" secondAttribute="leading" constant="23" id="MIW-AM-sB5"/>
+                                <constraint firstItem="Xce-WA-UVO" firstAttribute="top" secondItem="BJB-Rq-HCD" secondAttribute="top" id="Qa5-ai-2ZC"/>
+                                <constraint firstAttribute="trailing" secondItem="Xce-WA-UVO" secondAttribute="trailing" constant="23" id="crv-4R-X25"/>
+                                <constraint firstAttribute="height" constant="98" id="ncK-0k-PNe"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="247" id="Aai-AA-uwQ"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="roundRadius">
+                            <real key="value" value="30"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" name="PopupBackColor"/>
+            <constraints>
+                <constraint firstItem="2dw-V8-bek" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="5e9-Ce-pEe"/>
+                <constraint firstItem="2dw-V8-bek" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="Au6-aK-SlM"/>
+                <constraint firstItem="eg2-ye-qWE" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="FbM-gG-ujs"/>
+                <constraint firstItem="eg2-ye-qWE" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="HPj-oa-b8G"/>
+                <constraint firstItem="eg2-ye-qWE" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="PhS-4v-Y4M"/>
+                <constraint firstAttribute="bottom" secondItem="eg2-ye-qWE" secondAttribute="bottom" id="m2o-xw-HTn"/>
+                <constraint firstAttribute="bottom" secondItem="2dw-V8-bek" secondAttribute="bottom" id="m6c-KN-tAL"/>
+            </constraints>
+            <point key="canvasLocation" x="-55.38461538461538" y="20.616113744075829"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="LogoRedColor">
+            <color red="1" green="0.23137254901960785" blue="0.18823529411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="PopupBackColor">
+            <color red="0.32941176470588235" green="0.32941176470588235" blue="0.32941176470588235" alpha="0.10000000149011612" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="titleViewBoarder">
+            <color red="0.74901960784313726" green="0.74901960784313726" blue="0.74901960784313726" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="labelColor">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
